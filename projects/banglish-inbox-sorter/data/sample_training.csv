@@ -1,0 +1,73 @@
+text,label
+dam koto,price
+eitar daam koto vai,price
+price koto apu,price
+price please,price
+koto taka eta,price
+ei shirt er dam janaben,price
+kom dame hobe na,price
+discount ache kono,price
+last price koto bolen,price
+duita nile koto rakhben,price
+how much is this,price
+offer price ta ki,price
+black color ta ache,availability
+stock e ache ki,availability
+size M hobe,availability
+eita ki available,availability
+xl size ache naki,availability
+abar kobe stock ashbe,availability
+onno color ache,availability
+is this in stock,availability
+red ta paoa jabe,availability
+42 size er juta ache,availability
+stock out naki,availability
+ar kono design ache,availability
+delivery charge koto,delivery
+dhakar baire delivery den,delivery
+koy din lagbe pete,delivery
+sylhet e pathano jabe,delivery
+home delivery ache,delivery
+cash on delivery hobe,delivery
+kalker moddhe delivery dite parben,delivery
+do you deliver to khulna,delivery
+delivery dite koto din lage,delivery
+chittagong e shipping charge koto,delivery
+courier e pathaben naki,delivery
+urgent delivery possible,delivery
+amar order kothay,order_status
+order ta kobe pabo,order_status
+order korsi ekhono pai nai,order_status
+parcel ekhono ashe nai,order_status
+order confirm hoise ki,order_status
+where is my order,order_status
+tracking number ta den,order_status
+gotokal order korechilam update ki,order_status
+amar parcel er khobor ki,order_status
+order number 1023 er status janan,order_status
+order ki pathano hoyeche,order_status
+rider ekhono call dey nai,order_status
+product ta chhera chilo,complaint
+bhul product pathaisen,complaint
+ferot dite chai,complaint
+refund chai,complaint
+quality onek kharap,complaint
+size choto hoise change korte chai,complaint
+bhanga jinish peyechi,complaint
+i want to return this,complaint
+chobir sathe mil nai,complaint
+taka ferot den,complaint
+exchange kora jabe eta nosto,complaint
+wrong item received,complaint
+bkash number ta den,payment
+bkash e payment kora jabe,payment
+nagad e taka pathabo,payment
+advance koto dite hobe,payment
+payment korsi check koren,payment
+card e pay korte parbo,payment
+taka pathiyechi confirm koren,payment
+can i pay by card,payment
+bkash e send money korlam,payment
+full payment age dite hobe,payment
+transaction id dilam dekhen,payment
+rocket e payment nen,payment

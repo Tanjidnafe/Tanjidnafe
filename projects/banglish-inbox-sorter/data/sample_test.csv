@@ -1,0 +1,31 @@
+text,label
+vai eta koto kore,price
+daaam koto porbe,price
+apu price ta bolen,price
+ektu kom rakha jay na,price
+what is the price of this bag,price
+blue color hobe ki,availability
+size L stock e ase,availability
+eta ki ekhon paoa jay,availability
+do you have this in black,availability
+notun stock kobe ashbe,availability
+rajshahi te delivery charge koto,delivery
+kotodin lagbe delivery te,delivery
+gramer bari pathano jabe ki,delivery
+cash on delivery den apnara,delivery
+shipping cost to sylhet,delivery
+amar parcel ta kothay ekhon,order_status
+3 din hoye gelo order pai nai,order_status
+order er update din please,order_status
+has my order shipped yet,order_status
+order ta ki confirm,order_status
+jama ta chhera ferot nin,complaint
+onno product diyechen keno,complaint
+kapor er quality baje,complaint
+i got a broken item,complaint
+amar refund kobe diben,complaint
+bkash number koto,payment
+nagad e pay kora jabe,payment
+advance payment korte hobe ki,payment
+payment done please check,payment
+taka send korsi dekhen,payment
