@@ -1,0 +1,58 @@
+LINDENMARK HOMES
+Request for Proposals: Tenancy Case Management Platform
+Supplier questionnaire (version 3, replaces version 2 issued in error)
+
+About us
+Lindenmark Homes is a not-for-profit landlord with 6,800 rented homes and around 190 staff. Our housing officers handle repairs complaints, rent arrears and neighbour disputes, currently in four separate tools. The Board approved this project in October. We expect to appoint one supplier for three years, with an option for two more.
+
+Completing this questionnaire
+* Answer in the boxes provided; you must not alter the question numbering.
+* Responses must be uploaded as a Word file by 5pm on 2 May.
+* Any answer over 300 words will be cut off at the limit.
+* Shortlisted suppliers shall be asked to give a demonstration in the week of 19 May.
+
+PART 1: Your organisation
+Q1 Give a short history of your organisation, including headcount and years trading.
+Q2 Tell us about up to three comparable contracts, ideally with other landlords or public bodies.
+Q3 Who would work on our account, and what are their qualifications?
+Q4 Please supply audited accounts for your last two financial years.
+Q5 What steps do you take to prevent modern slavery in your supply chain?
+
+PART 2: Using the platform
+Many of our officers work from tenants' kitchens as much as from a desk, and eleven colleagues use assistive technology.
+* Colleagues who rely on screen magnifiers or voice control must be able to do every task that others can.
+* Officers must be able to open and update a case from a tablet browser.
+* We would prefer that staff can change the wording of field names themselves.
+* The platform must produce tenant letters from our own templates and send them to our print and post provider.
+* A web chat assistant that answers tenants' common questions would be welcome.
+Q6 How would a team leader see caseloads by officer and pull the figures into a spreadsheet?
+Q7 Explain how the platform flags a tenant who may pose a risk to a visiting officer.
+Q8 Which other products do you already link to, and is there an extra charge for connecting our own?
+
+PART 3: Keeping information safe
+We hold sensitive information about vulnerable people. Our data protection officer, who sits in the Governance team, will read this part.
+* A second proof of identity must be asked for whenever someone logs in from outside our offices.
+* A history of who has looked at or exported a case must be kept for at least six years.
+* Case files must be deleted automatically once they reach the end date in our retention schedule.
+Q9 In which country would our information be stored?
+Q10 Describe what you would do, and how quickly we would be told, if our information were stolen or leaked.
+Q11 How soon after a serious vulnerability is published do you apply the fix?
+Q12 How are encryption keys looked after, and who can get at them?
+
+PART 4: Getting started and running the service
+Our current contracts end on 30 November. Staff have been through two failed system changes, so there is some fatigue.
+* Open cases from all four tools must be moved over, and we must be able to check them before switch-over.
+* Refresher sessions for new starters should be available throughout the contract.
+* Faults that stop officers working must be fixed within the same working day.
+Q13 Set out the main phases of your rollout and what you would need from us at each one.
+Q14 How do you deal with requests that fall outside the agreed scope?
+Q15 What checks does an update go through before it reaches our staff?
+Q16 How will you measure and reduce the carbon footprint of the service?
+
+PART 5: Cost
+Our finance system pays suppliers on the last Thursday of the month.
+Q17 State your charges for 190 users, separating one-off costs from annual ones.
+* There must be no charge for returning our information at the end of the contract.
+
+Declaration
+The person signing must be authorised to commit the supplier. We may withdraw this request at any time and shall not be liable for bid costs. Questions to the Procurement Team, who aim to reply within two working days.

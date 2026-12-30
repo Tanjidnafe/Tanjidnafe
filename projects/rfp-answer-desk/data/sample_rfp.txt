@@ -1,0 +1,43 @@
+Lakeview Community Clinics (invented sample)
+Request for Proposal: Appointment and Records System
+
+1. Background
+Lakeview runs six community clinics with 140 staff.
+Appointments are kept in spreadsheets and paper diaries today.
+
+2. Security
+2.1 The supplier must encrypt patient data in transit and at rest.
+2.2 Staff must sign in with multi-factor authentication.
+2.3 The system must keep a full audit trail of who viewed or changed a record.
+2.4 The supplier must notify the clinic of a data breach within 24 hours.
+2.5 The supplier must hold a current ISO 27001 certificate.
+2.6 An independent penetration test must be carried out every year.
+
+3. Service
+3.1 The service must be available 99.9% of the time each month.
+3.2 A telephone help desk must be open from 07:00 to 21:00, seven days a week.
+3.3 Critical incidents must be acknowledged within 15 minutes.
+3.4 Backups must be taken daily, and data must be restored within 8 hours after a failure.
+3.5 In which country will our data be stored?
+
+4. Functions
+4.1 The system must work on tablets and phones used by visiting nurses.
+4.2 Managers should be able to build their own reports and export them to Excel.
+4.3 The system must send patients a reminder by SMS one day before an appointment.
+4.4 The interface should be available in Bengali and English.
+4.5 The system must connect to our accounting software through an API.
+4.6 Ideally patients could choose their own appointment slot online.
+
+5. Delivery
+5.1 Describe your approach to rollout across our six clinics, with a timeline.
+5.2 Our existing spreadsheets must be moved into the new system and checked.
+5.3 What training do you provide for clinic staff?
+5.4 A named project manager must send us a progress report every week.
+5.5 Please provide two references for similar projects.
+5.6 The supplier must carry professional indemnity insurance.
+5.7 Please provide a full breakdown of costs, including any extra charges.
+5.8 What happens to our data when the contract ends?
+
+6. Submitting your proposal
+Proposals must be received by 15 February 2027.
+Proposals must not exceed 20 pages.

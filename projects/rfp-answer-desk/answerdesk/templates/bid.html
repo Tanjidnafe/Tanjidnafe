@@ -1,0 +1,114 @@
+{% extends "base.html" %}
+{% block title %}{{ bid.title }}{% endblock %}
+{% macro state(i) %}{{ 'approved' if i.status == 'approved' else i.level }}{% endmacro %}
+{% block main %}
+<div class="row">
+  <div>
+    <h1>{{ bid.title }}</h1>
+    <p class="sub">{{ bid.client }}{% if bid.client %}, {% endif %}{{ bid.deadline|nice_date }}{% if bid.deadline %} ({{ bid.deadline|days_left }}){% endif %}</p>
+  </div>
+  <div class="actions">
+    <a class="button" href="{{ url_for('export', bid_id=bid.id, kind='xlsx') }}">Matrix (Excel)</a>
+    <a class="button" href="{{ url_for('export', bid_id=bid.id, kind='docx') }}">Response (Word)</a>
+  </div>
+</div>
+
+<section class="overview" aria-label="Progress">
+  <p><strong>{{ summary.approved }} of {{ summary.total }}</strong> approved. <strong>{{ summary.must_open }}</strong> mandatory left. <strong>{{ summary.gaps }}</strong> possible gaps.</p>
+  <div class="map">
+    {% for i in items %}<a class="{{ state(i) }}{% if current and i.id == current.id %} here{% endif %}" href="{{ url_for('bid', bid_id=bid.id, item=i.id, show=show) }}" title="{{ i.position }}. {{ i.text|truncate(90) }}" aria-label="Requirement {{ i.position }}, {{ STATUSES.approved if i.status == 'approved' else LEVELS[i.level] }}">{{ i.position }}</a>{% endfor %}
+  </div>
+  <p class="key"><span class="approved">Approved</span><span class="match">Match</span><span class="check">Check</span><span class="gap">Possible gap</span></p>
+</section>
+
+<div class="desk">
+  <div class="list">
+    <nav class="filters" aria-label="Filter requirements">
+      {% for key, name in FILTERS.items() %}<a href="{{ url_for('bid', bid_id=bid.id, show=key) }}" {% if key == show %}aria-current="true"{% endif %}>{{ name }}</a>{% endfor %}
+    </nav>
+    <ol>
+      {% for i in shown %}
+      <li class="{{ state(i) }}{% if current and i.id == current.id %} here{% endif %}">
+        <a href="{{ url_for('bid', bid_id=bid.id, item=i.id, show=show) }}">
+          <span class="n">{{ i.position }}</span>
+          <span>{{ i.text }}<small>{{ KINDS[i.kind] }}, {{ STATUSES.approved|lower if i.status == 'approved' else LEVELS[i.level]|lower }}{% if i.owner %}, {{ i.owner }}{% endif %}</small></span>
+        </a>
+      </li>
+      {% else %}<li class="none">Nothing here with this filter.</li>
+      {% endfor %}
+    </ol>
+  </div>
+
+  {% if current %}
+  <article class="detail">
+    <p class="sub">{{ current.position }}{% if current.section %}, {{ current.section }}{% endif %} <span class="tag {{ state(current) }}">{{ STATUSES.approved if current.status == 'approved' else LEVELS[current.level] }}</span> <span class="tag">{{ KINDS[current.kind] }}</span></p>
+    <h2>{{ current.text }}</h2>
+
+    {% if current.level == 'gap' and not chosen %}<p>No close match. Look at the nearest library entries below. If none fits, write a new answer, or decide whether you can meet this at all.</p>{% endif %}
+    <form method="post" action="{{ url_for('save_item', item_id=current.id) }}" class="stack answer">
+      <input type="hidden" name="token" value="{{ token }}"><input type="hidden" name="show" value="{{ show }}">
+      <input type="hidden" name="entry_id" value="{{ chosen.id if chosen else '' }}">
+      <label for="answer"><h3>Your answer</h3></label>
+      <textarea id="answer" name="answer" rows="6">{{ answer }}</textarea>
+      {% if compare %}
+      <div class="compare"><p>The client asks for <strong>{{ compare[0]|join(', ') }}</strong>. Your answer says <strong>{{ compare[1]|join(', ') }}</strong>.</p>
+        <label class="tick"><input type="checkbox" name="compared" value="1" {% if current.status == 'approved' %}checked{% endif %}> I compared the numbers, and this answer is right</label></div>
+      {% endif %}
+      <div class="pair">
+        <label>Owner <input name="owner" maxlength="80" value="{{ current.owner }}"></label>
+        {% if not chosen %}<label>Save as a new library entry <input name="new_title" maxlength="200" placeholder="Title, or leave empty"></label>{% endif %}
+      </div>
+      <div class="actions">
+        <button class="primary" name="action" value="approve">Approve</button>
+        <button name="action" value="save">Save draft</button>
+        <button name="action" value="ai">Reword with local AI</button>
+        <button class="quiet" name="action" value="leave_out">Not a requirement</button>
+      </div>
+    </form>
+
+    <h3>From your library</h3>
+    <ul class="suggestions">
+      {% for s, e in suggestions %}
+      <li {% if chosen and e.id == chosen.id %}class="chosen"{% endif %}>
+        <div class="row"><strong>{{ e.title }}</strong>
+          {% if chosen and e.id == chosen.id %}<span class="tag">In use</span>{% else %}<a class="button small" href="{{ url_for('bid', bid_id=bid.id, item=current.id, show=show, use=e.id) }}">Use this</a>{% endif %}</div>
+        <p>{{ e.body }}</p>
+        <small>Score {{ '%.2f'|format(s.score) }}. {% if s.shared %}Shared words: {{ s.shared|join(', ') }}.{% else %}No shared words.{% endif %} Reviewed {{ e.reviewed|nice_date }}{% if e is old %}, <b class="warn">over a year ago</b>{% endif %}.</small>
+      </li>
+      {% else %}<li>Your library is empty.</li>
+      {% endfor %}
+    </ul>
+    <form class="other" method="get">
+      <input type="hidden" name="item" value="{{ current.id }}"><input type="hidden" name="show" value="{{ show }}">
+      <label>Another entry <select name="use">{% for id, e in entries.items() %}<option value="{{ id }}" {% if chosen and id == chosen.id %}selected{% endif %}>{{ e.title }}</option>{% endfor %}</select></label>
+      <button class="small">Use this</button>
+    </form>
+
+  </article>
+  {% endif %}
+</div>
+
+{% if left_out %}
+<details class="left-out">
+  <summary>{{ left_out|length }} sentences were left out. Check that no requirement was missed.</summary>
+  <ul>
+    {% for s in left_out %}
+    <li><span>{{ s.text }}</span>
+      <form method="post" action="{{ url_for('add_item', item_id=s.id) }}"><input type="hidden" name="token" value="{{ token }}">
+        <select name="kind" aria-label="Type">{% for k, name in KINDS.items() %}<option value="{{ k }}">{{ name }}</option>{% endfor %}</select>
+        <button class="small">Add</button></form></li>
+    {% endfor %}
+  </ul>
+</details>
+{% endif %}
+
+<div class="actions foot">
+  <form method="post" action="{{ url_for('bid_action', bid_id=bid.id, action='match') }}"><input type="hidden" name="token" value="{{ token }}"><button>Match again</button></form>
+  <form method="post" action="{{ url_for('bid_action', bid_id=bid.id, action='delete') }}" onsubmit="return confirm('Delete this bid and all its answers?')"><input type="hidden" name="token" value="{{ token }}"><button class="quiet">Delete bid</button></form>
+</div>
+<script>
+  // Keep the open requirement in view inside the list.
+  const list = document.querySelector(".list ol"), here = list.querySelector(".here");
+  if (here) list.scrollTop = here.offsetTop - list.offsetTop - 60;
+</script>
+{% endblock %}

@@ -1,0 +1,59 @@
+CORVANE VALLEY WATER AUTHORITY
+INVITATION TO TENDER: CVWA/ICT/0417
+Provision of a Works Permit and Inspection Records System
+
+SECTION A - INTRODUCTION
+
+A.1 The Authority supplies drinking water to some 410,000 properties and employs 1,260 people across nine depots. Permits to work are at present raised on carbon-copy pads and re-keyed into a database built in 2009.
+A.2 In this document "Critical Fault" means any fault which prevents a permit from being issued or closed. "Contractor" means the organisation awarded the contract.
+A.3 The Authority must comply with the Reservoirs Order and is inspected against it every second year.
+
+SECTION B - INSTRUCTIONS TO TENDERERS
+
+B.1 Tenders must be received through the procurement portal no later than noon on 19 March. Late tenders shall not be opened.
+B.2 Tenderers shall submit one PDF not exceeding 60 pages, and pricing must be sealed in a separate file.
+B.3 Tenders will be scored 60% on quality and 40% on cost.
+
+SECTION C - SPECIFICATION
+
+C.1 Operation and service
+C.1.1 The system shall be operational for not less than 99.9% of each calendar month.
+C.1.2 Planned outages shall be notified to the Authority's duty controller at least ten working days beforehand.
+C.1.3 The Contractor shall begin work on a Critical Fault within fifteen minutes of it being logged. The Authority's control room is staffed at all times, including public holidays.
+C.1.4 A member of the Contractor's staff shall be reachable by telephone at any hour of the day or night.
+C.1.5 In the event of total loss of the primary site, no more than four hours of entered data shall be lost.
+C.1.6 It is desirable that the Authority be invited to witness a recovery exercise annually.
+
+C.2 Information security
+C.2.1 Officers shall sign in using their existing Authority network credentials, without a further password.
+C.2.2 The ability to approve a permit shall be confined to persons designated as Authorising Engineers.
+C.2.3 It shall be possible to establish who altered a permit, what was altered and when.
+C.2.4 Information held on disk and information passing over any network shall be rendered unreadable to third parties by a recognised cipher.
+C.2.5 The Contractor shall hold current ISO/IEC 27001 certification covering the services offered.
+C.2.6 Independent ethical hacking of the system shall be commissioned at least once in every twelve months.
+C.2.7 All Contractor personnel attending operational sites shall hold a valid national security vetting clearance.
+
+C.3 Functional matters
+C.3.1 The system shall display permit locations on a map using the Authority's pipe network layers.
+C.3.2 The system shall exchange work order numbers with the Authority's asset management package without manual re-keying.
+C.3.3 Field crews shall be able to complete an inspection where there is no signal, with entries uploading once a connection returns. Roughly a third of the Authority's pumping stations lie in areas without coverage.
+C.3.4 Depot managers should be able to assemble their own summaries of open permits without recourse to ICT.
+C.3.5 Isolation tags shall be printed from the system on the Authority's existing thermal label printers.
+
+C.4 Delivery
+C.4.1 The system shall be in live use at all nine depots within twenty weeks of contract signature.
+C.4.2 All permits closed since January 2015 shall be carried across from the 2009 database. That database holds an estimated 220,000 records, some of them duplicated.
+C.4.3 No version shall be released to depots until the Authority has seen written evidence that it was tested.
+C.4.4 The Contractor shall report progress to the Authority's Programme Board every four weeks.
+C.4.5 Persons named in the tender shall not be withdrawn from the work without the Authority's prior consent.
+
+C.5 Commercial
+C.5.1 Rates tendered shall remain unchanged for three years from commencement.
+C.5.2 The Contractor shall maintain professional indemnity insurance of not less than five million for each claim.
+C.5.3 Service credits of 5% of the monthly charge shall fall due for each month in which a service level is missed.
+C.5.4 On expiry the Contractor shall hand over the Authority's records in a non-proprietary format and thereafter erase its own copies.
+
+SECTION D - GENERAL
+
+D.1 The Authority does not bind itself to accept the lowest or any tender. Clarification questions must be raised on the portal by 5 March, and answers shall be published to all tenderers.
+D.2 Costs incurred in preparing a tender shall be borne by the tenderer.

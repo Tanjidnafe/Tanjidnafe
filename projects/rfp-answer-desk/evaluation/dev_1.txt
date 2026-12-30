@@ -1,0 +1,54 @@
+VELLACOTT ESTUARY PORT AUTHORITY
+Request for Proposal VEPA/ICT/27-004: Berth Permit and Contractor Records System
+
+SECTION 1 - INTRODUCTION
+1.1 Vellacott Estuary Port Authority ("the Authority") manages two cargo terminals and a fishing quay, and issues roughly 9,000 work permits to contractors each year.
+1.2 Permits are currently raised on paper and tracked in spreadsheets held separately by each terminal office.
+1.3 The Authority now seeks a single system for permit applications, approvals and contractor records.
+
+SECTION 2 - INSTRUCTIONS TO TENDERERS
+2.1 Tenders must be received by 12:00 on 18 February 2027 through the Authority's e-procurement portal.
+2.2 Each tender must be submitted as a single PDF not exceeding 40 pages, excluding annexes.
+2.3 Clarification questions must be raised in writing no later than ten days before the closing date.
+2.4 The Authority is not bound to accept the lowest or any tender and will not reimburse the cost of preparing one.
+
+SECTION 3 - SECURITY AND INFORMATION PROTECTION
+3.1 The Contractor shall protect all Authority information with strong encryption both while it is stored and while it travels over any network.
+3.2 The Contractor shall ensure that staff sign in with the Authority's existing corporate identity service rather than a separate password.
+3.3 The System shall restrict each user to the functions and terminal areas appropriate to their duties.
+3.4 The System shall maintain a tamper-proof history showing who approved, amended or cancelled each permit and when.
+3.5 The Contractor shall commission independent intrusion testing of the System at least annually and remedy serious findings without delay.
+3.6 The Contractor shall notify the Authority's Security Officer within 24 hours of becoming aware of any unauthorised disclosure of Authority information.
+3.7 The Contractor shall hold a current ISO/IEC 27001 certificate covering the services offered and provide a copy with its tender.
+3.8 All Contractor personnel with access to live data shall have passed a criminal record and identity check before such access is granted.
+
+SECTION 4 - SERVICE LEVELS
+4.1 The System shall be available for not less than 99.8 per cent of each calendar month.
+4.2 The Contractor shall provide a telephone helpline staffed at all hours, as the terminals operate day and night.
+4.3 Any fault that stops permits being issued shall be acknowledged within fifteen minutes and resolved within two hours.
+4.4 No more than one hour of entered information shall be lost in the event of a catastrophic failure.
+4.5 Authority data shall be held only in data centres located within a jurisdiction approved by the Authority in advance.
+
+SECTION 5 - FUNCTIONAL SCOPE
+5.1 Contractors range from one-person welding firms to multinational dredging companies.
+5.2 The System shall allow a permit to pass through a configurable chain of approvers, with automatic escalation when an approver does not act.
+5.3 Gate officers shall be able to verify a permit by scanning a QR code on a handheld device.
+5.4 The System shall warn a contractor and the terminal office before an insurance certificate or safety card expires.
+5.5 The System shall exchange permit status with the Authority's gate barrier and finance software through published programming interfaces.
+5.6 The System should present managers with on-screen summaries of open, overdue and rejected permits for each terminal.
+5.7 Existing contractor records held in spreadsheets shall be transferred into the System and reconciled before it enters service.
+5.8 Archived paper permits from the past seven years should be scanned, indexed and made searchable by the Contractor.
+
+SECTION 6 - DELIVERY AND CONTRACT
+6.1 The Authority expects to award the contract in April 2027.
+6.2 The Contractor shall have the System in operational use at both terminals no later than five months after contract signature.
+6.3 The Contractor shall nominate an individual accountable for delivery who reports progress and risks to the Authority's Programme Board at agreed intervals.
+6.4 The Contractor shall instruct gate officers and terminal clerks in the use of the System before go-live, including those on night shifts.
+6.5 The Contractor shall maintain professional indemnity insurance of not less than USD 2,000,000 for the duration of the contract.
+6.6 The Contractor shall deposit the source code with an independent escrow agent, to be released to the Authority if the Contractor ceases to trade.
+6.7 Upon expiry or termination, the Contractor shall return all Authority information in a usable format and certify its destruction.
+6.8 Charges shall be stated as fixed sums and shall remain unchanged for the initial three-year term.
+
+SECTION 7 - EVALUATION
+7.1 Tenders will be scored 60 per cent on quality and 40 per cent on price.
+7.2 A tender that omits the signed declaration in Annex B must be treated as non-compliant.

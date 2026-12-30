@@ -1,0 +1,56 @@
+Juniper Steps Early Learning Trust
+We're looking for a new way to run our nurseries' paperwork
+
+Who we are
+We're a charity running eleven nurseries and after-school clubs, with about 260 staff and 1,400 children on roll. Our managers spend far too many evenings copying the same details between registers, forms and an ageing database. We'd love to give them those evenings back.
+
+What we hope to find
+One system, friendly enough for a room leader on a busy morning, that keeps child records, attendance, incidents and parent messages together. We aren't technical people, so please answer in plain language.
+
+Day to day
+- It would be great if staff could do the register on a tablet or their own phone without installing anything complicated.
+- We need parents to get a text message within minutes if their child hasn't arrived as expected.
+- Room leaders must be able to record an accident and have the parent sign it on screen at pick-up.
+- Ideally parents could pay their fees by card from the same place they read our messages.
+- Staff-to-child ratios need to be visible live, room by room, with a warning when we're about to fall short.
+- How easily can a manager put together a monthly occupancy report for our trustees, and can it arrive in their inbox automatically?
+
+Keeping children's information safe
+Some of what we hold is extremely sensitive, including safeguarding notes. A few questions, then.
+Who can see what, and how would you stop a volunteer from opening a safeguarding file?
+Can you show us afterwards who looked at or changed a child's record?
+Where in the world would our information physically live?
+How is information scrambled so that a lost laptop or intercepted connection doesn't expose it?
+If something did leak, how quickly would we hear from you and what would you tell us?
+What happens if your servers fail or someone deletes a month of registers by mistake?
+You must be able to delete an individual family's records on request while keeping the ones the law makes us retain.
+
+Getting started
+We know change is hard for busy teams. Our quietest weeks are in August.
+- Please tell us how you'd get all our nurseries switched over before the September 2027 intake.
+- Our current database has nine years of child and family records that need to come across accurately.
+- What training would you give staff who aren't confident with computers, and is there anything they can rewatch later?
+- A single named person we can ring about the rollout would make a big difference to us.
+
+Once we're up and running
+Our doors open at 7am and the last child usually leaves around 6.30pm, Monday to Friday.
+- Someone needs to be there to help us whenever our nurseries are open.
+- When the system goes down at drop-off time, how fast will you react?
+- How often is the system unavailable, including for your own upkeep?
+- Several of our team have low vision or dyslexia, so screens should work well with larger text and screen-reading tools.
+- Many families speak Polish or Somali at home, and we'd like the parent-facing screens in those languages.
+- We already use a separate payroll package and would rather not type staff hours into it twice.
+
+About you
+Tell us about other organisations you've done this kind of work for, ideally ones we could speak to.
+Who would actually be working with us, and what have they done before?
+What are your environmental commitments, for example on the carbon footprint of your hosting?
+Anyone from your team who visits a nursery must hold an up-to-date enhanced safeguarding check.
+
+Money and the small print
+Please set out what we'd pay in year one and every year after, including anything charged as an extra.
+If we ever leave, how do we get our records back?
+Do you offer a reduced rate for registered charities?
+
+Sending us your proposal
+Email your proposal to procurement@junipersteps.example by 5pm on Friday 12 March 2027. Your proposal must be no longer than 15 pages and must include a completed cover sheet. Please don't send printed copies. We'll invite three suppliers to give a demonstration in April, and we'll score proposals on ease of use, safety of information, support and cost.

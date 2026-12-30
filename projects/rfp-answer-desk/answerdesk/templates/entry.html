@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% block title %}{{ entry.title or 'New entry' }}{% endblock %}
+{% block main %}
+<h1>{{ entry.title or 'New entry' }}</h1>
+<form class="stack" method="post">
+  <input type="hidden" name="token" value="{{ token }}">
+  <label>Title <input name="title" required maxlength="200" value="{{ entry.title }}"></label>
+  <label>Answer <textarea name="body" rows="7" required>{{ entry.body }}</textarea></label>
+  <label>How clients ask about it <small>One per line. Approved answers add the client's wording here.</small>
+    <textarea name="questions" rows="8">{{ entry.questions|join('\n') }}</textarea></label>
+  <div class="actions">
+    <button class="primary">Save entry</button>
+    {% if entry.id %}<button name="action" value="delete" formnovalidate onclick="return confirm('Delete this entry from the library?')">Delete entry</button>{% endif %}
+  </div>
+</form>
+{% endblock %}

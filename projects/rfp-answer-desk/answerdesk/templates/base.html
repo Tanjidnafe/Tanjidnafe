@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}Bids{% endblock %} - RFP Answer Desk</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="{{ url_for('home') }}">RFP Answer Desk</a>
+    <nav>
+      <a href="{{ url_for('home') }}" {% if request.path == '/' or '/bids' in request.path %}aria-current="page"{% endif %}>Bids</a>
+      <a href="{{ url_for('library') }}" {% if '/library' in request.path %}aria-current="page"{% endif %}>Answer library</a>
+    </nav>
+  </header>
+  <main>
+    {% for kind, message in get_flashed_messages(with_categories=true) %}
+    <p class="flash {{ kind }}" role="status">{{ message }}</p>
+    {% endfor %}
+    {% block main %}{% endblock %}
+  </main>
+</body>
+</html>

@@ -1,0 +1,122 @@
+[
+ {
+  "text": "First thing, customers have to be able to sign off their drawing on screen, with a proper legally valid signature.",
+  "kind": "must",
+  "entry": null
+ },
+ {
+  "text": "The fitters are on Android phones and a couple of old iPads, so it has to work properly on those.",
+  "kind": "must",
+  "entry": "mobile"
+ },
+ {
+  "text": "They also need to snap photos of the finished job and have them land on the right job sheet.",
+  "kind": "must",
+  "entry": null
+ },
+ {
+  "text": "It must talk to our bookkeeping software so Orla isn't typing invoices in twice.",
+  "kind": "must",
+  "entry": "api-integration"
+ },
+ {
+  "text": "Denny's spreadsheet (about 3,000 rows, going back to 2018) needs to come over into the new thing and be right.",
+  "kind": "must",
+  "entry": "data-migration"
+ },
+ {
+  "text": "Fitters shouldn't be able to see what we charge, only me, Orla and the showroom managers.",
+  "kind": "must",
+  "entry": "access-control"
+ },
+ {
+  "text": "Would be good to know who changed a job when something goes wrong, no blame, just so we can find out.",
+  "kind": "should",
+  "entry": "audit-logs"
+ },
+ {
+  "text": "We need a text message going out to the customer the day before we turn up.",
+  "kind": "must",
+  "entry": null
+ },
+ {
+  "text": "I'd also love a Monday morning page that shows me what's late and what's been sold, emailed if possible.",
+  "kind": "should",
+  "entry": "reporting"
+ },
+ {
+  "text": "Ideally it would work out the most sensible driving route for each van too, but we can live without that.",
+  "kind": "should",
+  "entry": null
+ },
+ {
+  "text": "What's it going to cost us, all in, for the first year and then every year after?",
+  "kind": "question",
+  "entry": "pricing"
+ },
+ {
+  "text": "Can we pay monthly rather than in one lump?",
+  "kind": "question",
+  "entry": "pricing"
+ },
+ {
+  "text": "How long before we'd actually be using it?",
+  "kind": "question",
+  "entry": "implementation-plan"
+ },
+ {
+  "text": "Have you done this for anyone about our size, and can I ring them?",
+  "kind": "question",
+  "entry": "company-experience"
+ },
+ {
+  "text": "Who picks up the phone if it breaks on a Saturday?",
+  "kind": "question",
+  "entry": "support-hours"
+ },
+ {
+  "text": "If your computers die, do we lose everything?",
+  "kind": "question",
+  "entry": "backup-recovery"
+ },
+ {
+  "text": "If we fall out or you go bust, how do I get my stuff back?",
+  "kind": "question",
+  "entry": "exit-plan"
+ },
+ {
+  "text": "Do you sell the tablets and the rugged cases as well or do we buy those ourselves?",
+  "kind": "question",
+  "entry": null
+ },
+ {
+  "text": "How would you teach the workshop lads to use it, bearing in mind half of them hate computers?",
+  "kind": "question",
+  "entry": "training"
+ },
+ {
+  "text": "If anybody ever gets hold of our customers' addresses we'd have to hear about it from you the same day.",
+  "kind": "must",
+  "entry": "security-incident"
+ },
+ {
+  "text": "Our insurer says customer details can't be kept outside the country, so please confirm you can stick to that.",
+  "kind": "must",
+  "entry": "hosting-location"
+ },
+ {
+  "text": "We take deposits by card in the showroom and the system must be able to take those payments.",
+  "kind": "must",
+  "entry": null
+ },
+ {
+  "text": "Two of the workshop team read Polish much better than English, so having the screens in Polish would be a nice extra.",
+  "kind": "should",
+  "entry": "languages"
+ },
+ {
+  "text": "We want one person to deal with the whole way through, not a different voice each week.",
+  "kind": "must",
+  "entry": "project-management"
+ }
+]

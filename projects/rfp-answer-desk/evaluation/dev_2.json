@@ -1,0 +1,152 @@
+[
+ {
+  "text": "It would be great if staff could do the register on a tablet or their own phone without installing anything complicated.",
+  "kind": "should",
+  "entry": "mobile"
+ },
+ {
+  "text": "We need parents to get a text message within minutes if their child hasn't arrived as expected.",
+  "kind": "must",
+  "entry": null
+ },
+ {
+  "text": "Room leaders must be able to record an accident and have the parent sign it on screen at pick-up.",
+  "kind": "must",
+  "entry": null
+ },
+ {
+  "text": "Ideally parents could pay their fees by card from the same place they read our messages.",
+  "kind": "should",
+  "entry": null
+ },
+ {
+  "text": "Staff-to-child ratios need to be visible live, room by room, with a warning when we're about to fall short.",
+  "kind": "must",
+  "entry": null
+ },
+ {
+  "text": "How easily can a manager put together a monthly occupancy report for our trustees, and can it arrive in their inbox automatically?",
+  "kind": "question",
+  "entry": "reporting"
+ },
+ {
+  "text": "Who can see what, and how would you stop a volunteer from opening a safeguarding file?",
+  "kind": "question",
+  "entry": "access-control"
+ },
+ {
+  "text": "Can you show us afterwards who looked at or changed a child's record?",
+  "kind": "question",
+  "entry": "audit-logs"
+ },
+ {
+  "text": "Where in the world would our information physically live?",
+  "kind": "question",
+  "entry": "hosting-location"
+ },
+ {
+  "text": "How is information scrambled so that a lost laptop or intercepted connection doesn't expose it?",
+  "kind": "question",
+  "entry": "data-encryption"
+ },
+ {
+  "text": "If something did leak, how quickly would we hear from you and what would you tell us?",
+  "kind": "question",
+  "entry": "security-incident"
+ },
+ {
+  "text": "What happens if your servers fail or someone deletes a month of registers by mistake?",
+  "kind": "question",
+  "entry": "backup-recovery"
+ },
+ {
+  "text": "You must be able to delete an individual family's records on request while keeping the ones the law makes us retain.",
+  "kind": "must",
+  "entry": null
+ },
+ {
+  "text": "Please tell us how you'd get all our nurseries switched over before the September 2027 intake.",
+  "kind": "question",
+  "entry": "implementation-plan"
+ },
+ {
+  "text": "Our current database has nine years of child and family records that need to come across accurately.",
+  "kind": "must",
+  "entry": "data-migration"
+ },
+ {
+  "text": "What training would you give staff who aren't confident with computers, and is there anything they can rewatch later?",
+  "kind": "question",
+  "entry": "training"
+ },
+ {
+  "text": "A single named person we can ring about the rollout would make a big difference to us.",
+  "kind": "should",
+  "entry": "project-management"
+ },
+ {
+  "text": "Someone needs to be there to help us whenever our nurseries are open.",
+  "kind": "must",
+  "entry": "support-hours"
+ },
+ {
+  "text": "When the system goes down at drop-off time, how fast will you react?",
+  "kind": "question",
+  "entry": "response-times"
+ },
+ {
+  "text": "How often is the system unavailable, including for your own upkeep?",
+  "kind": "question",
+  "entry": "uptime"
+ },
+ {
+  "text": "Several of our team have low vision or dyslexia, so screens should work well with larger text and screen-reading tools.",
+  "kind": "should",
+  "entry": "accessibility"
+ },
+ {
+  "text": "Many families speak Polish or Somali at home, and we'd like the parent-facing screens in those languages.",
+  "kind": "should",
+  "entry": "languages"
+ },
+ {
+  "text": "We already use a separate payroll package and would rather not type staff hours into it twice.",
+  "kind": "should",
+  "entry": "api-integration"
+ },
+ {
+  "text": "Tell us about other organisations you've done this kind of work for, ideally ones we could speak to.",
+  "kind": "question",
+  "entry": "company-experience"
+ },
+ {
+  "text": "Who would actually be working with us, and what have they done before?",
+  "kind": "question",
+  "entry": "key-staff"
+ },
+ {
+  "text": "What are your environmental commitments, for example on the carbon footprint of your hosting?",
+  "kind": "question",
+  "entry": null
+ },
+ {
+  "text": "Anyone from your team who visits a nursery must hold an up-to-date enhanced safeguarding check.",
+  "kind": "must",
+  "entry": null
+ },
+ {
+  "text": "Please set out what we'd pay in year one and every year after, including anything charged as an extra.",
+  "kind": "question",
+  "entry": "pricing"
+ },
+ {
+  "text": "If we ever leave, how do we get our records back?",
+  "kind": "question",
+  "entry": "exit-plan"
+ },
+ {
+  "text": "Do you offer a reduced rate for registered charities?",
+  "kind": "question",
+  "entry": "pricing"
+ }
+]

@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+{% block title %}Answer library{% endblock %}
+{% block main %}
+<div class="row">
+  <h1>Answer library</h1>
+  <a class="button primary" href="{{ url_for('edit_entry') }}">New entry</a>
+</div>
+{% if entries %}
+<div class="scroll">
+<table>
+  <thead><tr><th>Entry</th><th>Known wordings</th><th>Last reviewed</th></tr></thead>
+  <tbody>
+  {% for e in entries %}
+    <tr>
+      <td><a href="{{ url_for('edit_entry', entry_id=e.id) }}">{{ e.title }}</a>{% if e.is_sample %} <small>sample</small>{% endif %}<br><small>{{ e.body|truncate(140) }}</small></td>
+      <td class="num">{{ e.questions|length }}</td>
+      <td>{{ e.reviewed|nice_date }}{% if e is old %}<br><span class="tag check">Over a year old</span>{% endif %}</td>
+    </tr>
+  {% endfor %}
+  </tbody>
+</table>
+</div>
+{% else %}
+<div class="empty"><p>The library is empty. An entry is one topic with an answer you have checked, such as backups or payment terms.</p></div>
+{% endif %}
+{% endblock %}

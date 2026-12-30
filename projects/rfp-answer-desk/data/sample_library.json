@@ -1,0 +1,283 @@
+[
+ {
+  "id": "support-hours",
+  "title": "Support hours and channels",
+  "reviewed": "2026-09-10",
+  "body": "Our help desk answers by phone, email and web portal from 08:00 to 20:00, Sunday to Thursday. Outside those hours an on-call engineer handles critical incidents only.",
+  "questions": [
+   "When can we contact your help desk?",
+   "Do you offer 24/7 support by telephone?",
+   "The supplier must provide a service desk during our opening hours",
+   "Who do we call if something breaks at the weekend?",
+   "What support channels are available: phone, email, chat?"
+  ]
+ },
+ {
+  "id": "response-times",
+  "title": "Incident response times (SLA)",
+  "reviewed": "2026-09-10",
+  "body": "We respond to critical incidents within 30 minutes and aim to restore service within 4 hours. High-priority tickets get a reply within 2 hours and normal tickets within one working day. We report SLA results every month.",
+  "questions": [
+   "How quickly do you respond to and fix faults?",
+   "Critical incidents must be acknowledged and resolved within agreed times",
+   "Describe your service level agreement for incident priority",
+   "How long until someone looks at an urgent problem or outage?"
+  ]
+ },
+ {
+  "id": "data-encryption",
+  "title": "Encryption of data",
+  "reviewed": "2026-06-02",
+  "body": "Customer data is encrypted in transit with TLS 1.2 or higher and at rest with AES-256. Keys are kept in a managed key vault and rotated every 12 months.",
+  "questions": [
+   "Data must be encrypted at rest and in transit",
+   "How do you protect stored information and network traffic?",
+   "Who manages the encryption keys?",
+   "Is the connection secure and is our information scrambled?"
+  ]
+ },
+ {
+  "id": "access-control",
+  "title": "Access control and login",
+  "reviewed": "2026-06-02",
+  "body": "Every user has a named account with role-based permissions. Multi-factor authentication is required for administrators and can be turned on for all users. Single sign-on works through SAML 2.0 and OpenID Connect.",
+  "questions": [
+   "The system must support single sign-on with our identity provider such as Azure AD",
+   "Users must only see what their role allows",
+   "Do you support two-factor or multi-factor authentication?",
+   "How do you manage user permissions, passwords and accounts?",
+   "Can we limit which staff can see private records?"
+  ]
+ },
+ {
+  "id": "audit-logs",
+  "title": "Audit logs",
+  "reviewed": "2026-06-02",
+  "body": "The system records sign-ins, permission changes, exports and record edits with user, time and IP address. Audit logs are read-only and kept for 24 months.",
+  "questions": [
+   "The system must keep an audit trail of all changes",
+   "Can we see who viewed, changed or deleted a record and when?",
+   "A full history of user activity shall be retained"
+  ]
+ },
+ {
+  "id": "backup-recovery",
+  "title": "Backup and disaster recovery",
+  "reviewed": "2026-05-18",
+  "body": "We take encrypted backups every night and keep them for 35 days in a second location. The recovery point objective is 24 hours and the recovery time objective is 8 hours. We test a full restore twice a year.",
+  "questions": [
+   "How often is data backed up and can it be restored?",
+   "What is your disaster recovery plan, RPO and RTO?",
+   "What happens to our data if a server fails or records are deleted by mistake?",
+   "The supplier must be able to recover lost data"
+  ]
+ },
+ {
+  "id": "hosting-location",
+  "title": "Hosting and data location",
+  "reviewed": "2026-05-18",
+  "body": "The service runs in a commercial cloud region in Singapore. Customer data stays in that region unless the customer agrees to a move in writing.",
+  "questions": [
+   "Where is our data stored and in which country?",
+   "Data must be held in a named data centre or region",
+   "Is the service cloud hosted or installed on our own servers?",
+   "Data residency and data sovereignty"
+  ]
+ },
+ {
+  "id": "uptime",
+  "title": "Availability target",
+  "reviewed": "2026-09-10",
+  "body": "We commit to 99.5 percent monthly availability, not counting planned maintenance. Maintenance is announced 5 working days ahead and done between 23:00 and 05:00.",
+  "questions": [
+   "The service must be available 99.9% of the time",
+   "How much downtime should we expect?",
+   "How is planned maintenance scheduled and announced?",
+   "What uptime do you guarantee?"
+  ]
+ },
+ {
+  "id": "implementation-plan",
+  "title": "Implementation approach and timeline",
+  "reviewed": "2026-08-01",
+  "body": "A standard rollout takes 10 to 14 weeks in five stages: discovery, design, build, user acceptance testing and go-live. Each stage ends with a written sign-off from the customer.",
+  "questions": [
+   "Provide a project timeline with key milestones",
+   "How long does it take to go live?",
+   "The system must be in use by a given date",
+   "Describe your approach to rollout and deployment across our sites"
+  ]
+ },
+ {
+  "id": "project-management",
+  "title": "Project management and reporting",
+  "reviewed": "2026-08-01",
+  "body": "A named project manager runs each project. The customer gets a weekly status report, a shared risk register and a steering meeting every month. Scope changes go through a written change request.",
+  "questions": [
+   "Who will be our single point of contact during the project?",
+   "The supplier must appoint a project manager and report progress",
+   "How do you manage project risks, issues and changes of scope?",
+   "Regular status meetings and progress reports are required"
+  ]
+ },
+ {
+  "id": "data-migration",
+  "title": "Data migration",
+  "reviewed": "2025-03-14",
+  "body": "We migrate data from Excel, CSV and SQL databases. The team runs two trial loads, compares record counts and sample records with the old system, and asks the customer to approve the result before go-live.",
+  "questions": [
+   "Existing records must be moved from the old system",
+   "How will you import our spreadsheets and current database?",
+   "How do you check that transferred records are complete and accurate?",
+   "Legacy data transfer and cleansing"
+  ]
+ },
+ {
+  "id": "training",
+  "title": "User training",
+  "reviewed": "2026-08-01",
+  "body": "We train administrators in a one-day workshop and end users in 90-minute online sessions. Recorded lessons and a written user guide are included. Extra on-site classes cost more.",
+  "questions": [
+   "What training do you provide for our staff?",
+   "Users and administrators must be trained before launch",
+   "Are there guides, videos or manuals for new starters?"
+  ]
+ },
+ {
+  "id": "api-integration",
+  "title": "API and integrations",
+  "reviewed": "2026-07-20",
+  "body": "The product has a documented REST API with JSON and webhooks. We have connected it to accounting, payroll and email systems. API access is included in the licence.",
+  "questions": [
+   "The system must integrate with our existing software",
+   "Do you have an open API?",
+   "Can it connect to our accounting, finance, payroll or CRM package?",
+   "Data must be exchanged automatically with other systems so we do not enter it twice"
+  ]
+ },
+ {
+  "id": "reporting",
+  "title": "Dashboards and reports",
+  "reviewed": "2026-07-20",
+  "body": "Users can build dashboards with filters and charts without coding. Reports can be scheduled by email and exported to Excel, CSV and PDF.",
+  "questions": [
+   "The system must provide reports and dashboards",
+   "Can managers build their own reports and export to Excel?",
+   "Can a report be emailed automatically every month?",
+   "Management information, statistics and summaries for managers"
+  ]
+ },
+ {
+  "id": "mobile",
+  "title": "Mobile and browser support",
+  "reviewed": "2026-07-20",
+  "body": "The web app works on phones and tablets and supports the current versions of Chrome, Edge, Firefox and Safari. There is no separate app in the app stores.",
+  "questions": [
+   "The system must work on phones and tablets",
+   "Do you have a mobile app for iOS and Android?",
+   "Which web browsers are supported?",
+   "Can staff in the field use it on their own device?"
+  ]
+ },
+ {
+  "id": "accessibility",
+  "title": "Accessibility",
+  "reviewed": "2025-02-11",
+  "body": "The interface is designed to meet WCAG 2.1 level AA. Keyboard use and screen readers are checked in each major release. We have not had an outside accessibility audit.",
+  "questions": [
+   "The system must meet WCAG accessibility standards",
+   "Is it usable by people with a disability, low vision or a screen reader?"
+  ]
+ },
+ {
+  "id": "languages",
+  "title": "Interface languages",
+  "reviewed": "2026-07-20",
+  "body": "The interface is available in English and Bengali. Users choose their own language, and administrators can edit the labels.",
+  "questions": [
+   "The interface must be available in more than one language",
+   "Is there a Bengali or other translated version?",
+   "Multilingual support for users who do not speak English"
+  ]
+ },
+ {
+  "id": "testing",
+  "title": "Testing and quality assurance",
+  "reviewed": "2026-04-05",
+  "body": "Developers write automated tests and every change is reviewed by a second engineer. Each release passes regression and performance testing in a staging environment. A test report is shared with the customer before go-live.",
+  "questions": [
+   "Describe how you test the software before release",
+   "The supplier must support user acceptance testing and fix defects",
+   "What quality assurance do you carry out?"
+  ]
+ },
+ {
+  "id": "security-testing",
+  "title": "Penetration tests and patching",
+  "reviewed": "2026-06-02",
+  "body": "An outside company carries out a penetration test once a year, and we share a summary under a confidentiality agreement. Critical security patches are installed within 7 days.",
+  "questions": [
+   "Independent penetration testing must be done every year",
+   "How quickly do you install security patches and fix vulnerabilities?",
+   "Has your security been tested by an outside company?"
+  ]
+ },
+ {
+  "id": "security-incident",
+  "title": "Data breach notification",
+  "reviewed": "2026-06-02",
+  "body": "If a security breach affects customer data, we tell the customer within 48 hours of confirming it. We then send a written report with the cause, the effect and the fix.",
+  "questions": [
+   "The supplier must notify us of any data breach",
+   "How soon will you tell us if our data is leaked, lost or hacked?",
+   "Describe your process for reporting a security incident"
+  ]
+ },
+ {
+  "id": "pricing",
+  "title": "Pricing and payment terms",
+  "reviewed": "2026-10-01",
+  "body": "Pricing has a one-time setup fee and a yearly licence per user. Invoices are payable within 30 days. Prices are fixed for the first 24 months of the contract.",
+  "questions": [
+   "Provide a full breakdown of costs",
+   "How much does it cost per user per year?",
+   "Prices must stay fixed for the contract term",
+   "What are your payment terms and are there extra charges or discounts?"
+  ]
+ },
+ {
+  "id": "company-experience",
+  "title": "Company background and similar work",
+  "reviewed": "2026-10-01",
+  "body": "Northfield Systems was founded in 2016 and has 48 employees. We have delivered 30 workflow and records projects for schools, clinics and logistics companies. Three client references are available on request.",
+  "questions": [
+   "Give examples of similar projects you have delivered",
+   "Provide references from existing clients",
+   "How long have you been in business and how many employees do you have?",
+   "Tell us about your company"
+  ]
+ },
+ {
+  "id": "key-staff",
+  "title": "Project team and CVs",
+  "reviewed": "2026-10-01",
+  "body": "The core team is a project manager, a business analyst, two developers and a test engineer. CVs are provided with the bid. A key person is replaced only with the customer's approval.",
+  "questions": [
+   "Who will work on our project and what is their experience?",
+   "Provide CVs of the key personnel",
+   "Named team members must not be changed without approval"
+  ]
+ },
+ {
+  "id": "exit-plan",
+  "title": "Contract end and data return",
+  "reviewed": "2026-05-18",
+  "body": "When a contract ends, the customer can download all data as CSV and original files for 60 days. After that we delete the data and send a written deletion certificate.",
+  "questions": [
+   "What happens to our data at the end of the contract?",
+   "Data must be returned and then deleted when the contract ends",
+   "Can we export everything and leave?",
+   "Describe your exit and handover arrangements"
+  ]
+ }
+]

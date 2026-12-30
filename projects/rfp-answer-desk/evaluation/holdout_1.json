@@ -1,0 +1,137 @@
+[
+ {
+  "text": "The system shall be operational for not less than 99.9% of each calendar month.",
+  "kind": "must",
+  "entry": "uptime"
+ },
+ {
+  "text": "Planned outages shall be notified to the Authority's duty controller at least ten working days beforehand.",
+  "kind": "must",
+  "entry": "uptime"
+ },
+ {
+  "text": "The Contractor shall begin work on a Critical Fault within fifteen minutes of it being logged.",
+  "kind": "must",
+  "entry": "response-times"
+ },
+ {
+  "text": "A member of the Contractor's staff shall be reachable by telephone at any hour of the day or night.",
+  "kind": "must",
+  "entry": "support-hours"
+ },
+ {
+  "text": "In the event of total loss of the primary site, no more than four hours of entered data shall be lost.",
+  "kind": "must",
+  "entry": "backup-recovery"
+ },
+ {
+  "text": "It is desirable that the Authority be invited to witness a recovery exercise annually.",
+  "kind": "should",
+  "entry": "backup-recovery"
+ },
+ {
+  "text": "Officers shall sign in using their existing Authority network credentials, without a further password.",
+  "kind": "must",
+  "entry": "access-control"
+ },
+ {
+  "text": "The ability to approve a permit shall be confined to persons designated as Authorising Engineers.",
+  "kind": "must",
+  "entry": "access-control"
+ },
+ {
+  "text": "It shall be possible to establish who altered a permit, what was altered and when.",
+  "kind": "must",
+  "entry": "audit-logs"
+ },
+ {
+  "text": "Information held on disk and information passing over any network shall be rendered unreadable to third parties by a recognised cipher.",
+  "kind": "must",
+  "entry": "data-encryption"
+ },
+ {
+  "text": "The Contractor shall hold current ISO/IEC 27001 certification covering the services offered.",
+  "kind": "must",
+  "entry": null
+ },
+ {
+  "text": "Independent ethical hacking of the system shall be commissioned at least once in every twelve months.",
+  "kind": "must",
+  "entry": "security-testing"
+ },
+ {
+  "text": "All Contractor personnel attending operational sites shall hold a valid national security vetting clearance.",
+  "kind": "must",
+  "entry": null
+ },
+ {
+  "text": "The system shall display permit locations on a map using the Authority's pipe network layers.",
+  "kind": "must",
+  "entry": null
+ },
+ {
+  "text": "The system shall exchange work order numbers with the Authority's asset management package without manual re-keying.",
+  "kind": "must",
+  "entry": "api-integration"
+ },
+ {
+  "text": "Field crews shall be able to complete an inspection where there is no signal, with entries uploading once a connection returns.",
+  "kind": "must",
+  "entry": null
+ },
+ {
+  "text": "Depot managers should be able to assemble their own summaries of open permits without recourse to ICT.",
+  "kind": "should",
+  "entry": "reporting"
+ },
+ {
+  "text": "Isolation tags shall be printed from the system on the Authority's existing thermal label printers.",
+  "kind": "must",
+  "entry": null
+ },
+ {
+  "text": "The system shall be in live use at all nine depots within twenty weeks of contract signature.",
+  "kind": "must",
+  "entry": "implementation-plan"
+ },
+ {
+  "text": "All permits closed since January 2015 shall be carried across from the 2009 database.",
+  "kind": "must",
+  "entry": "data-migration"
+ },
+ {
+  "text": "No version shall be released to depots until the Authority has seen written evidence that it was tested.",
+  "kind": "must",
+  "entry": "testing"
+ },
+ {
+  "text": "The Contractor shall report progress to the Authority's Programme Board every four weeks.",
+  "kind": "must",
+  "entry": "project-management"
+ },
+ {
+  "text": "Persons named in the tender shall not be withdrawn from the work without the Authority's prior consent.",
+  "kind": "must",
+  "entry": "key-staff"
+ },
+ {
+  "text": "Rates tendered shall remain unchanged for three years from commencement.",
+  "kind": "must",
+  "entry": "pricing"
+ },
+ {
+  "text": "The Contractor shall maintain professional indemnity insurance of not less than five million for each claim.",
+  "kind": "must",
+  "entry": null
+ },
+ {
+  "text": "Service credits of 5% of the monthly charge shall fall due for each month in which a service level is missed.",
+  "kind": "must",
+  "entry": null
+ },
+ {
+  "text": "On expiry the Contractor shall hand over the Authority's records in a non-proprietary format and thereafter erase its own copies.",
+  "kind": "must",
+  "entry": "exit-plan"
+ }
+]

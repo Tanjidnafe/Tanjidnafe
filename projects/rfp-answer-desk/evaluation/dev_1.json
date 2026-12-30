@@ -1,0 +1,137 @@
+[
+ {
+  "text": "The Contractor shall protect all Authority information with strong encryption both while it is stored and while it travels over any network.",
+  "kind": "must",
+  "entry": "data-encryption"
+ },
+ {
+  "text": "The Contractor shall ensure that staff sign in with the Authority's existing corporate identity service rather than a separate password.",
+  "kind": "must",
+  "entry": "access-control"
+ },
+ {
+  "text": "The System shall restrict each user to the functions and terminal areas appropriate to their duties.",
+  "kind": "must",
+  "entry": "access-control"
+ },
+ {
+  "text": "The System shall maintain a tamper-proof history showing who approved, amended or cancelled each permit and when.",
+  "kind": "must",
+  "entry": "audit-logs"
+ },
+ {
+  "text": "The Contractor shall commission independent intrusion testing of the System at least annually and remedy serious findings without delay.",
+  "kind": "must",
+  "entry": "security-testing"
+ },
+ {
+  "text": "The Contractor shall notify the Authority's Security Officer within 24 hours of becoming aware of any unauthorised disclosure of Authority information.",
+  "kind": "must",
+  "entry": "security-incident"
+ },
+ {
+  "text": "The Contractor shall hold a current ISO/IEC 27001 certificate covering the services offered and provide a copy with its tender.",
+  "kind": "must",
+  "entry": null
+ },
+ {
+  "text": "All Contractor personnel with access to live data shall have passed a criminal record and identity check before such access is granted.",
+  "kind": "must",
+  "entry": null
+ },
+ {
+  "text": "The System shall be available for not less than 99.8 per cent of each calendar month.",
+  "kind": "must",
+  "entry": "uptime"
+ },
+ {
+  "text": "The Contractor shall provide a telephone helpline staffed at all hours, as the terminals operate day and night.",
+  "kind": "must",
+  "entry": "support-hours"
+ },
+ {
+  "text": "Any fault that stops permits being issued shall be acknowledged within fifteen minutes and resolved within two hours.",
+  "kind": "must",
+  "entry": "response-times"
+ },
+ {
+  "text": "No more than one hour of entered information shall be lost in the event of a catastrophic failure.",
+  "kind": "must",
+  "entry": "backup-recovery"
+ },
+ {
+  "text": "Authority data shall be held only in data centres located within a jurisdiction approved by the Authority in advance.",
+  "kind": "must",
+  "entry": "hosting-location"
+ },
+ {
+  "text": "The System shall allow a permit to pass through a configurable chain of approvers, with automatic escalation when an approver does not act.",
+  "kind": "must",
+  "entry": null
+ },
+ {
+  "text": "Gate officers shall be able to verify a permit by scanning a QR code on a handheld device.",
+  "kind": "must",
+  "entry": null
+ },
+ {
+  "text": "The System shall warn a contractor and the terminal office before an insurance certificate or safety card expires.",
+  "kind": "must",
+  "entry": null
+ },
+ {
+  "text": "The System shall exchange permit status with the Authority's gate barrier and finance software through published programming interfaces.",
+  "kind": "must",
+  "entry": "api-integration"
+ },
+ {
+  "text": "The System should present managers with on-screen summaries of open, overdue and rejected permits for each terminal.",
+  "kind": "should",
+  "entry": "reporting"
+ },
+ {
+  "text": "Existing contractor records held in spreadsheets shall be transferred into the System and reconciled before it enters service.",
+  "kind": "must",
+  "entry": "data-migration"
+ },
+ {
+  "text": "Archived paper permits from the past seven years should be scanned, indexed and made searchable by the Contractor.",
+  "kind": "should",
+  "entry": null
+ },
+ {
+  "text": "The Contractor shall have the System in operational use at both terminals no later than five months after contract signature.",
+  "kind": "must",
+  "entry": "implementation-plan"
+ },
+ {
+  "text": "The Contractor shall nominate an individual accountable for delivery who reports progress and risks to the Authority's Programme Board at agreed intervals.",
+  "kind": "must",
+  "entry": "project-management"
+ },
+ {
+  "text": "The Contractor shall instruct gate officers and terminal clerks in the use of the System before go-live, including those on night shifts.",
+  "kind": "must",
+  "entry": "training"
+ },
+ {
+  "text": "The Contractor shall maintain professional indemnity insurance of not less than USD 2,000,000 for the duration of the contract.",
+  "kind": "must",
+  "entry": null
+ },
+ {
+  "text": "The Contractor shall deposit the source code with an independent escrow agent, to be released to the Authority if the Contractor ceases to trade.",
+  "kind": "must",
+  "entry": null
+ },
+ {
+  "text": "Upon expiry or termination, the Contractor shall return all Authority information in a usable format and certify its destruction.",
+  "kind": "must",
+  "entry": "exit-plan"
+ },
+ {
+  "text": "Charges shall be stated as fixed sums and shall remain unchanged for the initial three-year term.",
+  "kind": "must",
+  "entry": "pricing"
+ }
+]

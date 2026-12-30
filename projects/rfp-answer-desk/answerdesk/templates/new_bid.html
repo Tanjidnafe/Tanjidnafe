@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% block title %}New bid{% endblock %}
+{% block main %}
+<h1>New bid</h1>
+<form class="stack" method="post" enctype="multipart/form-data">
+  <input type="hidden" name="token" value="{{ token }}">
+  <label>Name <input name="title" required maxlength="200" value="{{ form.title }}"></label>
+  <label>Client <input name="client" maxlength="200" value="{{ form.client }}"></label>
+  <label>Deadline <input name="deadline" type="date" value="{{ form.deadline }}"></label>
+  <label>RFP file <small>.docx, .pdf, .txt or .md, up to 10 MB</small><input name="file" type="file" accept=".docx,.pdf,.txt,.md"></label>
+  <label>Or paste the text <textarea name="text" rows="10">{{ form.text }}</textarea></label>
+  <div><button class="primary">Read the RFP</button></div>
+</form>
+{% endblock %}
