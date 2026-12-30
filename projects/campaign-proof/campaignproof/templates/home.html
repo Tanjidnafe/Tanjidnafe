@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block main %}
+<div class="row"><h1>Clients</h1><a class="button primary" href="{{ url_for('edit_client') }}">New client</a></div>
+{% if clients %}
+<div class="scroll"><table>
+  <thead><tr><th>Client</th><th class="num">Orders</th><th>Orders up to</th><th class="num">Campaigns</th></tr></thead>
+  <tbody>{% for c in clients %}<tr>
+    <td><a href="{{ url_for('client', client_id=c.id) }}">{{ c.name }}</a></td><td class="num">{{ '{:,}'.format(c.orders) }}</td>
+    <td>{{ w.day(c.last_day) if c.last_day else 'No orders yet' }}</td><td class="num">{{ c.campaigns }}</td></tr>{% endfor %}</tbody>
+</table></div>
+{% else %}
+<div class="card">
+  <p>Add a shop or restaurant, import its orders, and enter your campaign dates. The app shows whether sales really rose, and makes a report for the client in Bangla or English.</p>
+  <form method="post" action="{{ url_for('sample') }}"><input type="hidden" name="token" value="{{ token }}"><button>Load sample data</button></form>
+</div>
+{% endif %}
+{% endblock %}

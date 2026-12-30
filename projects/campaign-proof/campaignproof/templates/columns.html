@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+{% block title %}Check the columns{% endblock %}
+{% block main %}
+<h1>Check the columns</h1>
+<p>{{ '{:,}'.format(count) }} rows found for {{ client.name }}. Phone numbers are turned into codes before they are saved.</p>
+<form class="stack" method="post">
+  <input type="hidden" name="token" value="{{ token }}">
+  <div class="fields">
+  {% for key, (label, needed, _) in FIELDS.items() %}
+    <label>{{ label }}{% if not needed %} <small>optional</small>{% endif %}
+      <select name="{{ key }}"><option value="">{{ 'Choose a column' if needed else 'Not in the file' }}</option>
+      {% for name in header %}<option value="{{ loop.index0 }}" {% if chosen.get(key) == loop.index0 %}selected{% endif %}>{{ name }}</option>{% endfor %}</select></label>
+  {% endfor %}
+  </div>
+  <div class="actions"><button class="primary">Add these orders</button><a class="button" href="{{ url_for('client', client_id=client.id) }}">Cancel</a></div>
+</form>
+<h2>First rows of the file</h2>
+<div class="scroll"><table><thead><tr>{% for name in header %}<th>{{ name }}</th>{% endfor %}</tr></thead>
+<tbody>{% for row in rows %}<tr>{% for cell in row %}<td>{{ cell if cell is not none else '' }}</td>{% endfor %}</tr>{% endfor %}</tbody></table></div>
+{% endblock %}

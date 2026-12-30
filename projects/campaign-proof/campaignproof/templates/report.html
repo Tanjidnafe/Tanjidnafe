@@ -1,0 +1,42 @@
+{% extends "base.html" %}
+{% block title %}{{ campaign.name }}{% endblock %}
+{% block main %}
+<div class="row tools">
+  <a href="{{ url_for('client', client_id=client.id) }}">Back to {{ client.name }}</a>
+  <div class="actions">
+    <a class="button" href="{{ url_for('report', campaign_id=campaign.id, lang='en' if t.language == 'bn' else 'bn') }}">{{ 'English' if t.language == 'bn' else 'বাংলা' }}</a>
+    <button class="primary" onclick="print()">Print or save as PDF</button>
+    <form method="post" action="{{ url_for('delete_campaign', campaign_id=campaign.id) }}" onsubmit="return confirm('Delete this campaign?')"><input type="hidden" name="token" value="{{ token }}"><button>Delete</button></form>
+  </div>
+</div>
+{% if j.overlap %}<p class="flash error tools">This campaign ran at the same time as {{ j.overlap|join(', ') }}. The result shows their joint effect.</p>{% endif %}
+<article class="report">
+  {% if client.is_sample %}<p class="sample">{{ t('sample') }}</p>{% endif %}
+  <header><p>{{ client.name }}</p><h1>{{ campaign.name }}</h1>
+    <p>{{ t('to', a=t.day(campaign.start), b=t.day(campaign.end)) }}. {{ campaign.item or t('whole_shop') }}.</p></header>
+  <p class="headline {{ r.verdict }}">{{ t(r.verdict, lift=t.percent(r.lift)) }}</p>
+  {% if shown %}
+  <table class="result"><tbody>
+    <tr><th scope="row">{{ t('actual') }}</th><td>{{ t.money(r.actual) }}</td></tr>
+    <tr><th scope="row">{{ t('expected') }}</th><td>{{ t.money(r.expected) }}</td></tr>
+    <tr class="sum"><th scope="row">{{ t('extra') }}</th><td>{{ t.money(r.extra) }}</td></tr>
+    <tr><th scope="row">{{ t('range') }}</th><td>{{ t('to', a=t.money(r.extra_low), b=t.money(r.extra_high)) }}</td></tr>
+    {% if r.verdict != 'unclear' %}
+    <tr><th scope="row">{{ t('profit', margin=t.percent(campaign.margin / 100)) }}</th><td>{{ t.money(j.profit) }}</td></tr>
+    <tr><th scope="row">{{ t('cost') }}</th><td>{{ t.money(campaign.cost) }}</td></tr>
+    <tr class="sum"><th scope="row">{{ t('net') }}</th><td>{{ t.money(j.net) }}<small>{{ t('to', a=t.money(j.net_low), b=t.money(j.net_high)) }}</small></td></tr>
+    {% else %}<tr><th scope="row">{{ t('cost') }}</th><td>{{ t.money(campaign.cost) }}</td></tr>{% endif %}
+  </tbody></table>
+  {% if r.verdict == 'unclear' %}<p>{{ t('unproven') }}</p>{% endif %}
+  {% if j.rest and j.rest.verdict in ('up', 'down', 'unclear') %}<p>{{ t('rest_' + j.rest.verdict) }}</p>{% endif %}
+  {% endif %}
+  {% if chart %}
+  <h2>{{ t('chart') }}{% if campaign.item %}: {{ campaign.item }}{% endif %}</h2>
+  {% if shown %}<p class="key"><span class="k-actual">{{ t('chart_actual') }}</span><span class="k-expected">{{ t('chart_expected') }}</span></p>{% endif %}
+  {{ chart }}
+  {% endif %}
+  {% if shown %}<h2>{{ t('how') }}</h2><p>{{ t('how_text', runs=r.practice_runs) }}</p><p>{{ t('caution') }}</p>{% endif %}
+  {% if ideas %}<h2>{{ t('ideas') }}</h2><ul>{% for idea in ideas %}<li>{{ idea }}</li>{% endfor %}</ul>{% endif %}
+  {% if client.prepared_by %}<footer>{{ t('prepared', name=client.prepared_by) }}</footer>{% endif %}
+</article>
+{% endblock %}

@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% block title %}{{ client.name or 'New client' }}{% endblock %}
+{% block main %}
+<h1>{{ client.name or 'New client' }}</h1>
+<form class="stack narrow" method="post">
+  <input type="hidden" name="token" value="{{ token }}">
+  <label>Client name <input name="name" required maxlength="200" value="{{ client.name }}"></label>
+  <label>Report prepared by <small>Your agency name, printed on the report</small><input name="prepared_by" maxlength="200" value="{{ client.prepared_by }}"></label>
+  <label>Gross margin in percent <small>What is left of 100 taka of sales after food or product cost. Ask the client.</small><input name="margin" inputmode="decimal" required value="{{ client.margin }}"></label>
+  <div class="actions"><button class="primary">Save</button>
+  {% if client.id %}<button name="action" value="delete" formnovalidate onclick="return confirm('Delete this client with all orders and campaigns?')">Delete client</button>{% endif %}</div>
+</form>
+{% endblock %}

@@ -1,0 +1,100 @@
+:root {
+  --ink: #1d2320; --soft: #59625d; --line: #d9ddda; --page: #f3f4f2; --card: #fff; --brand: #7a1f3d;
+  --blue: #257de0; --up: #1c6b3f; --down: #a62b1f; --unclear: #6b5410;
+  color-scheme: light;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--page); color: var(--ink); font: 16px/1.55 "Segoe UI", "Nirmala UI", system-ui, -apple-system, Roboto, "Noto Sans Bengali", sans-serif; }
+a { color: var(--brand); }
+:focus-visible { outline: 3px solid var(--blue); outline-offset: 2px; }
+.top { background: var(--brand); padding: 12px 24px; display: flex; gap: 28px; align-items: baseline; }
+.top a { color: #fff; text-decoration: none; }
+.top a:first-child { font-weight: 700; font-size: 18px; }
+main { max-width: 1120px; margin: 0 auto; padding: 24px; }
+h1 { font-size: 27px; line-height: 1.3; margin: 0; }
+h2 { font-size: 20px; margin: 0 0 12px; }
+h3 { font-size: 16px; margin: 0 0 12px; }
+p { margin: 0 0 12px; max-width: 72ch; }
+section { margin-top: 28px; }
+small, .note { color: var(--soft); font-size: 14px; }
+.row { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; }
+main > .row { margin-bottom: 20px; }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 6px; padding: 18px 20px; }
+button, .button { font: inherit; display: inline-block; padding: 8px 14px; border: 1px solid #a3aaa6; border-radius: 4px; background: #fff; color: var(--ink); text-decoration: none; cursor: pointer; }
+button:hover, .button:hover { border-color: var(--brand); }
+.primary { background: var(--brand); border-color: var(--brand); color: #fff; }
+.primary:hover { background: #5f152e; }
+.actions { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+input, select { font: inherit; font-weight: 400; width: 100%; padding: 8px 10px; border: 1px solid #a3aaa6; border-radius: 4px; background: #fff; color: var(--ink); }
+.file { width: auto; max-width: 100%; }
+label { font-weight: 600; display: grid; align-content: end; gap: 4px; }
+label small { font-weight: 400; }
+.stack { display: grid; gap: 16px; }
+.narrow { max-width: 560px; margin-top: 20px; }
+.fields { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
+.flash { padding: 10px 14px; border-radius: 4px; background: #e0efe6; color: #14502e; max-width: none; }
+.flash.error { background: #f8e2df; color: #7c1d14; }
+.scroll { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; background: var(--card); }
+.scroll > table:not(.heat) { border: 1px solid var(--line); }
+th, td { text-align: left; padding: 10px 14px; border-bottom: 1px solid var(--line); }
+thead th { font-size: 14px; color: var(--soft); white-space: nowrap; }
+.num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+details { margin-top: 12px; }
+summary { cursor: pointer; font-weight: 600; }
+details form { margin-top: 16px; }
+.verdict { font-weight: 600; white-space: nowrap; }
+.verdict.up, .headline.up { color: var(--up); } .verdict.down, .headline.down { color: var(--down); }
+.verdict.unclear, .headline.unclear { color: var(--unclear); }
+.figures { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px 32px; margin: 0 0 20px; }
+.figures dt { color: var(--soft); font-size: 14px; }
+.figures dd { margin: 0; font-size: 26px; font-weight: 700; line-height: 1.3; }
+.figures p { color: var(--soft); font-size: 14px; margin: 0; }
+.two { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 460px), 1fr)); gap: 20px; margin-top: 20px; }
+.two section { margin: 0; min-width: 0; }
+.bars th, .bars td { padding: 5px 8px 5px 0; border: 0; font-weight: 400; }
+.bars th { white-space: nowrap; }
+.bars .bar { width: 40%; }
+.bars .bar span { display: block; height: 14px; background: var(--blue); border-radius: 0 4px 4px 0; }
+.change { color: var(--soft); }
+.heat { font-size: 13px; font-variant-numeric: tabular-nums; border-collapse: separate; border-spacing: 2px; }
+.heat th, .heat td { padding: 6px 2px; border: 0; text-align: center; min-width: 32px; }
+.heat tbody th { text-align: left; padding-right: 6px; }
+.heat td { background: color-mix(in srgb, #17549b var(--share), #eef4fc); border-radius: 2px; }
+.heat td.dark { color: #fff; }
+.chart { display: block; width: 100%; height: auto; }
+.chart text { font-size: 12px; fill: var(--soft); }
+.chart .label { fill: var(--ink); font-weight: 600; }
+.chart .grid { stroke: #e6e9e7; }
+.chart .band { fill: #f3ece0; }
+.chart polyline { fill: none; stroke-width: 2; stroke-linejoin: round; }
+.chart .actual { stroke: var(--blue); }
+.chart .expected { stroke: #3d4541; stroke-dasharray: 5 4; }
+.hit rect { fill: transparent; } .hit circle { fill: var(--blue); stroke: #fff; stroke-width: 2; opacity: 0; }
+.hit:hover circle { opacity: 1; }
+.key { display: flex; gap: 20px; font-size: 14px; margin-bottom: 4px; }
+.key span::before { content: ""; display: inline-block; width: 22px; border-top: 2px solid var(--blue); margin-right: 8px; vertical-align: 4px; }
+.key .k-expected::before { border-top: 2px dashed #3d4541; }
+.report { background: var(--card); border: 1px solid var(--line); border-radius: 6px; padding: 36px 44px; max-width: 860px; margin: 0 auto; }
+.report header p { color: var(--soft); margin: 0; }
+.report h2 { margin-top: 28px; font-size: 18px; }
+.sample { color: var(--unclear); font-weight: 600; }
+.headline { font-size: 22px; font-weight: 700; line-height: 1.4; margin: 24px 0 16px; }
+.result td { text-align: right; font-variant-numeric: tabular-nums; }
+.result th { font-weight: 400; }
+.result th, .result td { padding: 8px 0; }
+.result .sum th, .result .sum td { font-weight: 700; }
+.result small { display: block; font-weight: 400; }
+.result { margin-bottom: 16px; }
+.report footer { margin-top: 28px; padding-top: 12px; border-top: 1px solid var(--line); color: var(--soft); }
+@media (max-width: 640px) { main { padding: 16px; } .report { padding: 20px 16px; } .top { padding: 12px 16px; } }
+@media print {
+  @page { size: A4; margin: 14mm; }
+  body { background: #fff; font-size: 11pt; }
+  .top, .tools, .flash { display: none !important; }
+  main, .report { padding: 0; border: 0; max-width: none; }
+  .report h2 { margin-top: 14pt; break-after: avoid; } .headline { margin: 12pt 0 8pt; }
+  .chart, li, tr { break-inside: avoid; }
+  .chart, .key span { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+}
+form + h2 { margin-top: 28px; }

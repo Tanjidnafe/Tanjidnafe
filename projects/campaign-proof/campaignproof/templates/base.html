@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="{{ t.language if t else 'en' }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}Clients{% endblock %} - Campaign Proof</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <header class="top"><a href="{{ url_for('home') }}">Campaign Proof</a><a href="{{ url_for('home') }}">Clients</a></header>
+  <main>
+    {% for kind, message in get_flashed_messages(with_categories=true) %}<p class="flash {{ kind }}" role="status">{{ message }}</p>{% endfor %}
+    {% block main %}{% endblock %}
+  </main>
+</body>
+</html>

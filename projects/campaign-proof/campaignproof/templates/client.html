@@ -1,0 +1,73 @@
+{% extends "base.html" %}
+{% block title %}{{ client.name }}{% endblock %}
+{% set VERDICTS = {'up': 'Clearly higher', 'down': 'Clearly lower', 'unclear': 'No clear change', 'short': 'Too little history', 'empty': 'No orders yet'} %}
+{% block main %}
+<div class="row"><h1>{{ client.name }}</h1><a class="button" href="{{ url_for('edit_client', client_id=client.id) }}">Edit client</a></div>
+
+{% if facts %}
+<section>
+  <div class="row"><h2>Campaigns</h2></div>
+  {% if campaigns %}
+  <div class="scroll"><table>
+    <thead><tr><th>Campaign</th><th>Dates</th><th>Promoted</th><th>Result</th><th class="num">Difference</th><th class="num">After cost</th></tr></thead>
+    <tbody>{% for c, j in campaigns %}<tr>
+      <td><a href="{{ url_for('report', campaign_id=c.id) }}">{{ c.name }}</a></td><td>{{ w.day(c.start) }} to {{ w.day(c.end) }}</td>
+      <td>{{ c.item or 'Whole shop' }}</td><td><span class="verdict {{ j.result.verdict }}">{{ VERDICTS[j.result.verdict] }}</span></td>
+      {% if j.result.verdict in ('up', 'down') %}<td class="num">{{ '{:+.0%}'.format(j.result.lift) }}</td><td class="num">{{ w.money(j.net) }}</td>
+      {% else %}<td class="num">not proven</td><td class="num">not proven</td>{% endif %}</tr>{% endfor %}</tbody>
+  </table></div>
+  {% endif %}
+  <details class="card" id="new-campaign" {% if not campaigns %}open{% endif %}><summary>Add a campaign</summary>
+    <form class="stack" method="post" action="{{ url_for('add_campaign', client_id=client.id) }}">
+      <input type="hidden" name="token" value="{{ token }}">
+      <div class="fields">
+        <label>Name <input name="name" required maxlength="200" placeholder="Eid video"></label>
+        <label>First day <input name="start" type="date" required></label>
+        <label>Last day <input name="end" type="date" required></label>
+        <label>Promoted item <select name="item"><option value="">Whole shop</option>{% for item in items %}<option>{{ item }}</option>{% endfor %}</select></label>
+        <label>Cost in taka <small>Ads, shooting and your fee</small><input name="cost" inputmode="decimal" required value="0"></label>
+        <label>Gross margin in percent <small>Lower it if you gave a discount</small><input name="margin" inputmode="decimal" required value="{{ client.margin }}"></label>
+      </div>
+      <div><button class="primary">Measure it</button></div>
+    </form></details>
+</section>
+
+<section>
+  <h2>Last 28 days</h2>
+  <dl class="figures">
+    <div><dt>Sales</dt><dd>{{ w.money(facts.sales) }}</dd>{% if facts.before %}<p>{{ '{:+.0%}'.format(facts.sales / facts.before - 1) }} on the 28 days before</p>{% endif %}</div>
+    <div><dt>Orders</dt><dd>{{ '{:,}'.format(facts.orders) }}</dd></div>
+    <div><dt>Average order</dt><dd>{{ w.money(facts.average) }}</dd></div>
+    {% if facts.customers %}<div><dt>Regulars who stopped</dt><dd>{{ facts.customers.lapsed }}</dd><p>of {{ facts.customers.regulars }} with 4 or more visits</p></div>{% endif %}
+  </dl>
+  <div class="card"><h3>Sales per day, last 90 days</h3>{{ chart }}</div>
+</section>
+
+<div class="two">
+  <section class="card">
+    <h3>Items in the last 28 days</h3>
+    <table class="bars"><tbody>{% for i in facts['items'][:10] %}<tr><th scope="row">{{ i.item }}</th>
+      <td class="bar"><span style="width: {{ (100 * i.sales / facts['items'][0].sales)|round(1) }}%"></span></td>
+      <td class="num">{{ w.money(i.sales) }}</td><td class="num change">{% if i.change is not none %}{{ '{:+.0%}'.format(i.change) }}{% endif %}</td></tr>{% endfor %}</tbody></table>
+    <p class="note">The last column is the change from the 28 days before.</p>
+  </section>
+  {% if facts.hours %}
+  {% set most = facts.hours.grid|map('max')|max %}
+  <section class="card">
+    <h3>Orders per hour, average of 8 weeks</h3>
+    <div class="scroll"><table class="heat"><thead><tr><th></th>{% for h in facts.hours.hours %}<th>{{ h }}</th>{% endfor %}</tr></thead>
+    <tbody>{% for row in facts.hours.grid %}<tr><th scope="row">{{ WEEKDAYS[loop.index0][:3] }}</th>{% for v in row %}<td class="{{ 'dark' if v > 0.55 * most }}" style="--share: {{ (100 * v / most)|round }}%">{{ '%.1f'|format(v) }}</td>{% endfor %}</tr>{% endfor %}</tbody></table></div>
+  </section>
+  {% endif %}
+</div>
+
+{% if ideas %}<section class="card"><h3>Ideas from this data</h3><ul>{% for idea in ideas %}<li>{{ idea }}</li>{% endfor %}</ul></section>{% endif %}
+{% endif %}
+
+<section class="card">
+  <h3>{{ 'Add newer orders' if facts else 'Import the orders' }}</h3>
+  <p>Export the orders from the POS or delivery app as .csv or .xlsx, with one row for each item. {% if facts %}You can use an export that overlaps. Orders that are already here are skipped. The orders now run from {{ w.day(facts.first) }} to {{ w.day(facts.last) }}.{% else %}Use at least 10 weeks from before the campaign.{% endif %}</p>
+  <form class="actions" method="post" enctype="multipart/form-data" action="{{ url_for('upload', client_id=client.id) }}">
+    <input type="hidden" name="token" value="{{ token }}"><input class="file" name="file" type="file" accept=".csv,.xlsx" required aria-label="Order file"><button>Next: check the columns</button></form>
+</section>
+{% endblock %}
