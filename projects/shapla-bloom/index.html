@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shapla Bloom</title>
+<meta name="description" content="Bangladesh's national flower, grown from about 575,000 points by the shader code shown beside it.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<canvas id="scene" aria-label="Animated 3D water lily. Drag to turn it, scroll to zoom."></canvas>
+
+<header>
+  <h1 lang="bn">শাপলা</h1>
+</header>
+
+<section id="panel" aria-label="Shader code">
+  <div class="bar">
+    <span id="where">stem()</span>
+    <span id="status" role="status"></span>
+  </div>
+  <div class="code">
+    <pre id="paint" aria-hidden="true"></pre>
+    <textarea id="edit" spellcheck="false" autocomplete="off" autocapitalize="off" wrap="off" aria-label="Editable flower shader"></textarea>
+  </div>
+</section>
+
+<nav aria-label="Controls">
+  <button id="replay">Replay</button>
+  <button id="toggle" aria-pressed="true">Code</button>
+  <button id="reset" hidden>Undo edits</button>
+  <button id="record">Save reel</button>
+  <span class="swatches" role="group" aria-label="Flower colour">
+    <button data-tint="white" aria-label="White" aria-pressed="true"></button>
+    <button data-tint="red" aria-label="Red" aria-pressed="false"></button>
+    <button data-tint="blue" aria-label="Blue" aria-pressed="false"></button>
+  </span>
+</nav>
+
+<!-- Plain scripts, not modules, so the page also works by double-clicking this file. -->
+<script src="src/flower.glsl.js"></script>
+<script src="src/points.js"></script>
+<script src="src/renderer.js"></script>
+<script src="src/editor.js"></script>
+<script src="src/recorder.js"></script>
+<script src="src/main.js"></script>
+</body>
+</html>
